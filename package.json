@@ -1,8 +1,8 @@
 {
-  "name": "portfolio-mine",
+  "name": "abdr-portfolio",
   "version": "1.0.0",
-  "description": "��#\u0000 \u0000a\u0000b\u0000d\u0000r\u0000\r\u0000 \u0000",
-  "main": "script.js",
+  "private": true,
+  "description": "Abdur Razzaq's paid media and web development portfolio.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -12,14 +12,10 @@
     "type": "git",
     "url": "git+https://github.com/ABDR-Again/abdr.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "type": "module",
-  "bugs": {
-    "url": "https://github.com/ABDR-Again/abdr/issues"
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
   },
-  "homepage": "https://github.com/ABDR-Again/abdr#readme",
   "devDependencies": {
     "vite": "^8.2.2"
   }
